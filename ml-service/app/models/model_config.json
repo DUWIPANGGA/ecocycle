@@ -1,0 +1,59 @@
+{
+  "model_name": "mobilenetv2_waste_classifier",
+  "backbone": "MobileNetV2 (transfer learning + fine-tuning)",
+  "pretrained_weights": "imagenet",
+  "num_classes": 4,
+  "input": {
+    "shape": [
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "color": "RGB"
+  },
+  "preprocessing": {
+    "function": "tf.keras.applications.mobilenet_v2.preprocess_input",
+    "equivalent": "x / 127.5 - 1.0",
+    "input_range_before_preprocess": [
+      0,
+      255
+    ],
+    "resize": "tf.image.resize bilinear (tanpa antialias) ke 224x224",
+    "note": "Model menerima gambar yang SUDAH di-preprocess (rentang [-1, 1])."
+  },
+  "output": {
+    "activation": "softmax",
+    "label_order": "lihat class_names.json"
+  },
+  "review_policy": {
+    "conf_threshold": 0.6,
+    "margin_threshold": 0.15,
+    "note": "Titik awal; kalibrasi dengan validation set."
+  },
+  "training": {
+    "seed": 42,
+    "batch_size": 32,
+    "lr_transfer": 0.001,
+    "lr_finetune": 1e-05,
+    "fine_tune_layers": 30,
+    "dropout": 0.3,
+    "dense_units": 256,
+    "class_weight_used": false,
+    "selected_stage": "transfer_learning"
+  },
+  "dataset": {
+    "structure": "flat",
+    "num_classes": 4,
+    "images_after_cleaning": 2608,
+    "split_sizes": {
+      "train": 1825,
+      "val": 391,
+      "test": 392
+    },
+    "imbalance_ratio": 1.0486656200941915,
+    "duplicates_removed": 283,
+    "label_conflicts_removed": 11
+  },
+  "tensorflow_version": "2.21.0"
+}

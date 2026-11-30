@@ -1,0 +1,305 @@
+{
+  "recommendations": {
+    "fertilizer": {
+      "label": "Fertilizer",
+      "title": "Potensi Pupuk Kompos",
+      "description": "Sampah ini berpotensi diolah menjadi pupuk atau kompos setelah melalui proses pengomposan."
+    },
+    "animal_feed": {
+      "label": "Animal Feed",
+      "title": "Potensi Pakan Ternak",
+      "description": "Sampah ini berpotensi menjadi bahan baku pakan ternak setelah melalui pengolahan dan pemeriksaan keamanan."
+    },
+    "recycling": {
+      "label": "Recycling",
+      "title": "Potensi Daur Ulang",
+      "description": "Sampah ini berpotensi didaur ulang menjadi bahan baku atau produk baru."
+    },
+    "other": {
+      "label": "Other",
+      "title": "Pengolahan Alternatif",
+      "description": "Sampah ini dapat diolah melalui metode alternatif seperti eco enzyme atau pemanfaatan kreatif."
+    },
+    "not_suitable": {
+      "label": "Not Suitable",
+      "title": "Tidak Direkomendasikan",
+      "description": "Sampah ini tidak direkomendasikan untuk metode pengolahan yang tersedia saat ini."
+    }
+  },
+  "rules": [
+    {
+      "waste_slugs": ["kulit-pisang"],
+      "recommendation": "fertilizer",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Pupuk Kompos",
+      "description": "Kulit pisang mengandung nutrisi yang baik untuk kompos dan dapat dicampur dengan bahan organik lain.",
+      "steps": [
+        "Bersihkan kulit pisang dari sisa kotoran dan label.",
+        "Potong menjadi bagian kecil agar lebih cepat terurai.",
+        "Campurkan dengan bahan organik lain dengan perbandingan seimbang.",
+        "Lakukan proses pengomposan dan balik secara berkala."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["sisa-sayuran"],
+      "recommendation": "fertilizer",
+      "alternatives": ["animal_feed", "other"],
+      "is_suitable": true,
+      "title": "Potensi Pupuk Kompos",
+      "description": "Sisa sayuran mudah terurai dan cocok dijadikan bahan kompos.",
+      "steps": [
+        "Pisahkan sisa sayuran dari plastik atau kemasan.",
+        "Cacah sisa sayuran menjadi bagian yang lebih kecil.",
+        "Campurkan ke dalam wadah kompos bersama bahan cokelat seperti daun kering.",
+        "Jaga kelembapan dan aerasi selama proses pengomposan."
+      ],
+      "safety_warning": [
+        "Pilih sisa sayuran yang belum berjamur atau membusuk parah."
+      ]
+    },
+    {
+      "waste_slugs": ["nasi-basi"],
+      "recommendation": "animal_feed",
+      "alternatives": ["fertilizer"],
+      "is_suitable": true,
+      "title": "Potensi Pakan Ternak Setelah Pengolahan",
+      "description": "Nasi basi dapat dimanfaatkan sebagai bahan baku pakan ternak setelah melalui pengolahan yang tepat.",
+      "steps": [
+        "Pisahkan nasi dari kemasan dan benda asing.",
+        "Panaskan atau fermentasikan sesuai prosedur pakan ternak.",
+        "Campurkan dalam porsi terbatas dengan pakan utama.",
+        "Konsultasikan komposisinya dengan peternak atau penyuluh."
+      ],
+      "safety_warning": [
+        "Jangan diberikan langsung tanpa pengolahan.",
+        "Hentikan penggunaan bila terlihat berjamur, berbau busuk, atau berubah warna.",
+        "Pastikan tidak bercampur sisa lauk hewani yang dapat mempercepat pembusukan."
+      ]
+    },
+    {
+      "waste_slugs": ["ampas-kopi"],
+      "recommendation": "fertilizer",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Pupuk Kompos",
+      "description": "Ampas kopi dapat memperkaya kompos dengan bahan organik dan nitrogen.",
+      "steps": [
+        "Keringkan ampas kopi untuk mengurangi kelembapan.",
+        "Campurkan dalam porsi sedang dengan bahan organik lain.",
+        "Aduk kompos secara berkala agar tidak menggumpal.",
+        "Gunakan kompos yang sudah matang pada tanaman."
+      ],
+      "safety_warning": [
+        "Gunakan dalam jumlah wajar karena ampas kopi bersifat asam."
+      ]
+    },
+    {
+      "waste_slugs": ["daun-kering"],
+      "recommendation": "fertilizer",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Pupuk Kompos",
+      "description": "Daun kering merupakan bahan cokelat yang membantu keseimbangan karbon dalam kompos.",
+      "steps": [
+        "Kumpulkan daun kering dan buang benda asing.",
+        "Cacah daun agar proses pengomposan lebih cepat.",
+        "Campurkan dengan bahan hijau seperti sisa sayuran.",
+        "Jaga kelembapan tumpukan kompos."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["cangkang-telur"],
+      "recommendation": "fertilizer",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Pupuk Kompos",
+      "description": "Cangkang telur dapat diolah menjadi campuran kompos yang kaya kalsium.",
+      "steps": [
+        "Bersihkan cangkang telur dari sisa putih atau kuning telur.",
+        "Keringkan cangkang lalu hancurkan menjadi butiran kecil.",
+        "Campurkan ke dalam kompos atau taburkan pada tanaman.",
+        "Aduk media tanam agar tercampur merata."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["sisa-buah"],
+      "recommendation": "animal_feed",
+      "alternatives": ["fertilizer", "other"],
+      "is_suitable": true,
+      "title": "Potensi Pakan Ternak Setelah Pemeriksaan",
+      "description": "Sisa buah dapat dimanfaatkan sebagai bahan pakan ternak setelah diperiksa keamanannya.",
+      "steps": [
+        "Pisahkan sisa buah dari kemasan dan biji yang berbahaya.",
+        "Cuci dan periksa kondisi buah.",
+        "Cacah buah agar mudah dicampur dengan pakan.",
+        "Berikan dalam porsi terbatas sesuai kebutuhan ternak."
+      ],
+      "safety_warning": [
+        "Pastikan sisa buah belum berjamur dan tidak bercampur bahan kimia.",
+        "Hindari bagian buah yang diketahui beracun bagi ternak."
+      ]
+    },
+    {
+      "waste_slugs": ["botol-plastik-pet"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Plastik PET",
+      "description": "Botol PET dapat didaur ulang menjadi serat plastik atau produk baru.",
+      "steps": [
+        "Kosongkan dan bilas botol dari sisa minuman.",
+        "Lepaskan tutup dan label bila memungkinkan.",
+        "Keringkan botol lalu pipihkan untuk menghemat ruang.",
+        "Setorkan ke bank sampah atau pengepul plastik."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["gelas-plastik"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Gelas Plastik",
+      "description": "Gelas plastik dapat dikumpulkan dan didaur ulang menjadi bahan plastik baru.",
+      "steps": [
+        "Bersihkan sisa minuman dan sisa makanan.",
+        "Keringkan gelas plastik.",
+        "Kumpulkan sesuai jenis plastiknya bila memungkinkan.",
+        "Setorkan ke fasilitas daur ulang terdekat."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["kaleng-aluminium"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Logam",
+      "description": "Kaleng aluminium memiliki nilai daur ulang yang tinggi.",
+      "steps": [
+        "Kosongkan dan bilas kaleng.",
+        "Keringkan kaleng untuk mencegah karat.",
+        "Pipihkan kaleng bila aman dilakukan.",
+        "Setorkan ke pengepul logam atau bank sampah."
+      ],
+      "safety_warning": [
+        "Hati-hati terhadap bagian kaleng yang tajam."
+      ]
+    },
+    {
+      "waste_slugs": ["kertas-hvs"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Kertas",
+      "description": "Kertas HVS dapat didaur ulang menjadi kertas baru.",
+      "steps": [
+        "Pastikan kertas kering dan tidak berminyak.",
+        "Pisahkan stapler, klip, atau plastik.",
+        "Kumpulkan kertas dalam keadaan rapi.",
+        "Setorkan ke bank sampah atau pengepul kertas."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["kardus"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Kardus",
+      "description": "Kardus dapat didaur ulang menjadi kertas kemasan baru.",
+      "steps": [
+        "Lepaskan selotip dan bahan plastik dari kardus.",
+        "Pastikan kardus kering dan tidak berjamur.",
+        "Lipat atau pipihkan kardus.",
+        "Setorkan ke pengepul atau bank sampah."
+      ],
+      "safety_warning": []
+    },
+    {
+      "waste_slugs": ["kantong-plastik"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Plastik Fleksibel",
+      "description": "Kantong plastik bersih dapat dikumpulkan untuk didaur ulang menjadi produk plastik baru.",
+      "steps": [
+        "Bersihkan kantong plastik dari sisa makanan.",
+        "Keringkan kantong plastik.",
+        "Kumpulkan dalam satu wadah agar tidak berserakan.",
+        "Setorkan ke fasilitas daur ulang yang menerima plastik fleksibel."
+      ],
+      "safety_warning": [
+        "Jangan mencampur kantong plastik dengan sampah organik."
+      ]
+    },
+    {
+      "waste_slugs": ["botol-kaca"],
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang Kaca",
+      "description": "Botol kaca utuh dapat digunakan kembali atau didaur ulang.",
+      "steps": [
+        "Bersihkan botol kaca dari sisa isi.",
+        "Periksa apakah botol masih utuh.",
+        "Simpan di wadah aman agar tidak pecah.",
+        "Setorkan ke bank sampah atau pengepul kaca."
+      ],
+      "safety_warning": [
+        "Jangan memegang pecahan kaca secara langsung.",
+        "Bungkus botol yang pecah dengan bahan aman sebelum dibuang."
+      ]
+    }
+  ],
+  "fallbacks": {
+    "wet": {
+      "recommendation": "fertilizer",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Pupuk Kompos",
+      "description": "Sampah basah umumnya berpotensi diolah menjadi kompos setelah dipilah dan diproses.",
+      "steps": [
+        "Pilah sampah dari bahan anorganik.",
+        "Cacah bahan organik menjadi bagian kecil.",
+        "Campurkan bahan hijau dan cokelat secara seimbang.",
+        "Lakukan pengomposan dengan aerasi dan kelembapan yang sesuai."
+      ],
+      "safety_warning": [
+        "Hindari sampah yang berjamur parah atau bercampur bahan kimia."
+      ]
+    },
+    "dry": {
+      "recommendation": "recycling",
+      "alternatives": ["other"],
+      "is_suitable": true,
+      "title": "Potensi Daur Ulang",
+      "description": "Sampah kering umumnya berpotensi didaur ulang setelah dipilah dan dibersihkan.",
+      "steps": [
+        "Pilah sampah berdasarkan jenis material.",
+        "Bersihkan dan keringkan material.",
+        "Setorkan ke bank sampah atau fasilitas daur ulang.",
+        "Ikuti panduan setempat untuk material khusus."
+      ],
+      "safety_warning": []
+    },
+    "unknown": {
+      "recommendation": "not_suitable",
+      "alternatives": [],
+      "is_suitable": false,
+      "title": "Tidak Direkomendasikan",
+      "description": "Jenis sampah belum dapat ditentukan sehingga belum ada rekomendasi pengolahan yang aman.",
+      "steps": [
+        "Pilah sampah secara manual.",
+        "Konsultasikan ke petugas pengelola sampah setempat."
+      ],
+      "safety_warning": [
+        "Jangan mengolah sampah yang belum diketahui jenisnya."
+      ]
+    }
+  }
+}

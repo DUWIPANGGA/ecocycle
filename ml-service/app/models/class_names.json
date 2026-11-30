@@ -1,0 +1,15 @@
+{
+  "num_classes": 4,
+  "class_names": [
+    "Hazardous",
+    "Non-Recyclable",
+    "Organic",
+    "Recyclable"
+  ],
+  "index_to_class": {
+    "0": "Hazardous",
+    "1": "Non-Recyclable",
+    "2": "Organic",
+    "3": "Recyclable"
+  }
+}

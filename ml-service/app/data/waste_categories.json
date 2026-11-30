@@ -1,0 +1,92 @@
+{
+  "categories": [
+    {
+      "code": "organic",
+      "name": "Sampah Organik Basah",
+      "slug": "sampah-organik-basah",
+      "type": "wet",
+      "description": "Sampah yang berasal dari makhluk hidup dan mudah terurai secara alami.",
+      "types": [
+        {
+          "name": "Kulit Pisang",
+          "slug": "kulit-pisang",
+          "description": "Kulit buah pisang yang masih bersih dan tidak berjamur."
+        },
+        {
+          "name": "Sisa Sayuran",
+          "slug": "sisa-sayuran",
+          "description": "Potongan sayuran atau sayur layu yang belum membusuk."
+        },
+        {
+          "name": "Nasi Basi",
+          "slug": "nasi-basi",
+          "description": "Nasi sisa yang sudah tidak layak dikonsumsi manusia."
+        },
+        {
+          "name": "Ampas Kopi",
+          "slug": "ampas-kopi",
+          "description": "Ampas kopi setelah proses penyeduhan."
+        },
+        {
+          "name": "Daun Kering",
+          "slug": "daun-kering",
+          "description": "Daun kering dari pekarangan atau kebun."
+        },
+        {
+          "name": "Cangkang Telur",
+          "slug": "cangkang-telur",
+          "description": "Cangkang telur ayam yang sudah dibersihkan."
+        },
+        {
+          "name": "Sisa Buah",
+          "slug": "sisa-buah",
+          "description": "Sisa buah segar yang tidak berjamur."
+        }
+      ]
+    },
+    {
+      "code": "inorganic",
+      "name": "Sampah Anorganik Kering",
+      "slug": "sampah-anorganik-kering",
+      "type": "dry",
+      "description": "Sampah yang sulit terurai secara alami dan berpotensi didaur ulang.",
+      "types": [
+        {
+          "name": "Botol Plastik PET",
+          "slug": "botol-plastik-pet",
+          "description": "Botol minuman berbahan PET yang sudah dibersihkan."
+        },
+        {
+          "name": "Gelas Plastik",
+          "slug": "gelas-plastik",
+          "description": "Gelas plastik sekali pakai yang bersih."
+        },
+        {
+          "name": "Kaleng Aluminium",
+          "slug": "kaleng-aluminium",
+          "description": "Kaleng minuman berbahan aluminium."
+        },
+        {
+          "name": "Kertas HVS",
+          "slug": "kertas-hvs",
+          "description": "Kertas bekas pakai yang masih kering."
+        },
+        {
+          "name": "Kardus",
+          "slug": "kardus",
+          "description": "Kardus bekas kemasan yang kering dan bersih."
+        },
+        {
+          "name": "Kantong Plastik",
+          "slug": "kantong-plastik",
+          "description": "Kantong plastik bekas yang bersih dan tidak bercampur organik."
+        },
+        {
+          "name": "Botol Kaca",
+          "slug": "botol-kaca",
+          "description": "Botol kaca utuh yang tidak pecah."
+        }
+      ]
+    }
+  ]
+}
